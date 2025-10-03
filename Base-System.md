@@ -59,9 +59,10 @@ archinstall
 Follow the prompts:
 
 - **Mirror**: Choose closest country  
-- **Disk configuration**: Use the best partition layout, select **Btrfs** filesystem with compression  
-- **Audio**: Select **PipeWire**, enable Bluetooth if available  
-- **Network**: Use ISO defaults  
+- **Disk configuration**: Use the best partition layout, select **Btrfs** filesystem with compression
+- **System**: Select **GRUB** as the bootloader
 - **Root password**: Set a secure root password  
-- **Create user**: Enter username and password, add user to `sudo` group  
+- **Create user**: Enter username and password, add user to `sudo` group
+- **Audio**: Select **PipeWire**, enable Bluetooth if available  
+- **Network**: Use ISO defaults    
 - **Install**: Run installation  
