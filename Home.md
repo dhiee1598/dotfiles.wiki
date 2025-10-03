@@ -5,7 +5,7 @@ Welcome to the Arch Linux Installation Wiki 🚀
 This is a **beginner-friendly step-by-step** guide to install Arch Linux on your computer, from wiping the disk to setting up a desktop environment.
 
 
-⚠️ **Disclaimer**: Arch Linux is a rolling release distribution. Things can change quickly. Always double-check the official Arch Wiki for the most up-to date instructions.
+⚠️ **Disclaimer**: Arch Linux is a *rolling release distribution*. Things can change quickly. Always double-check the official [Arch Wiki](https://wiki.archlinux.org) for the most up-to date instructions.
 
 ---
 
@@ -45,15 +45,15 @@ Before you begin, make sure you have:
 
 Here’s the flow of the installation process:
 
-- Preparation – Download Arch ISO & create bootable USB
+- **Preparation** – Download Arch ISO & create bootable USB
 
-- Boot & Internet – Boot into USB, connect WiFi (using iwctl) or LAN
+- **Boot & Internet** – Boot into USB, connect WiFi (using `iwctl`) or LAN
 
-- Disk Setup – Wipe disk, format partitions, choose Btrfs with compression
+- **Disk Setup** – Wipe disk, format partitions, choose Btrfs with compression
 
-- Base Install – Install core packages, set up GRUB bootloader
+- **Base Install** – Install core packages, set up GRUB bootloader
 
-- Desktop Environment – Install GNOME & tweaks
+- **Desktop Environment** – Install GNOME & tweaks
 
 ---
 
@@ -75,10 +75,10 @@ Navigate through the following pages in the sidebar:
 
 ## 🎯 Why Arch Linux?
 
-- Lightweight & minimal – you control what’s installed
+- **Lightweight & minimal** – you control what’s installed
 
-- Rolling release – always up to date
+- **Rolling release** – always up to date
 
-- Learning experience – you’ll understand Linux internals
+- **Learning experience** – you’ll understand Linux internals
 
-- Huge community & documentation – the Arch Wiki is unmatched
+- **Huge community & documentation** – the Arch Wiki is unmatched
