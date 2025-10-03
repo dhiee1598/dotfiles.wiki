@@ -1,4 +1,4 @@
-# Install the Base System
+# Install a Desktop Environment (GNOME)
 
 This guide covers the **basic Arch Linux installation** using the `archinstall` guided installer.
 
