@@ -65,7 +65,7 @@ Navigate through the following pages in the sidebar:
 
 [Boot and Connect to Internet](https://github.com/dhiee1598/dotfiles/wiki/Home/Boot-and-Internet)
 
-[Format the Disk](https://github.com/dhiee1598/dotfiles/wiki/Home/Base-System)
+[Format the Disk](https://github.com/dhiee1598/dotfiles/wiki/Format-Disk)
 
 [Install the Base System](https://github.com/dhiee1598/dotfiles/wiki/Home/Base-System)
 
