@@ -12,4 +12,3 @@ This guide walks you through a **basic installation** of Arch Linux.
 - [Format the Disk (Wipe & Use Whole Disk)](Format-Disk)
 - [Install the Base System](Base-System)
 - [Install a Desktop Environment (GNOME)](Desktop-Environment)
-- [Post Installation](Post-Installation)
