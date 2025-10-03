@@ -1,21 +1,88 @@
-🐧 Arch Linux Installation Guide
+# 🐧 Arch Linux Installation Guide
 
 Welcome to the Arch Linux Installation Wiki 🚀
-This guide walks you through a basic installation of Arch Linux.
 
-⚠️ Note: This is a beginner-friendly guide.
-For detailed instructions, always check the official Arch Wiki: https://wiki.archlinux.org
+This is a beginner-friendly step-by-step guide to install Arch Linux on your computer, from wiping the disk to setting up a desktop environment.
 
-📑 About this Guide
 
-This wiki covers the following stages:
+⚠️ Disclaimer: Arch Linux is a rolling release distribution. Things can change quickly. Always double-check the official Arch Wiki for the most up-to date instructions.
 
-- Preparing your system
+---
 
-- Booting and connecting to the internet
+📑 What You’ll Learn
 
-- Formatting the disk (wipe & whole-disk method)
+This guide walks you through:
 
-- Installing the base system and GRUB
+Preparing installation media
 
-- Installing a desktop environment (GNOME)
+Booting Arch Linux and connecting to the internet
+
+Partitioning and formatting the disk
+
+Installing the base system with GRUB bootloader
+
+Configuring essential system settings
+
+Installing the GNOME desktop environment
+
+Post-installation tweaks and tips
+
+By the end, you’ll have a fully working Arch Linux system with GNOME.
+
+🛠️ Prerequisites
+
+Before you begin, make sure you have:
+
+A USB stick (at least 2GB) to create bootable media
+
+A stable internet connection
+
+Basic Linux knowledge (commands, terminal usage)
+
+Willingness to experiment and troubleshoot 😅
+
+🗂️ Workflow Overview
+
+Here’s the flow of the installation process:
+
+Preparation – Download Arch ISO & create bootable USB
+
+Boot & Internet – Boot into USB, connect WiFi (using iwctl) or LAN
+
+Disk Setup – Wipe disk, format partitions, choose Btrfs with compression
+
+Base Install – Install core packages, set up GRUB bootloader
+
+Configuration – Time, locale, hostname, users, sudo
+
+Desktop Environment – Install GNOME & tweaks
+
+Post Installation – Drivers, updates, apps, customization
+
+📂 Sections of this Wiki
+
+Navigate through the following pages in the sidebar:
+
+[Preparation](https://github.com/dhiee1598/dotfiles/wiki/Home/Preparation)
+
+[Boot and Connect to Internet](https://github.com/dhiee1598/dotfiles/wiki/Home/Boot-and-Internet)
+
+Format the Disk
+
+[Install the Base System](https://github.com/dhiee1598/dotfiles/wiki/Home/Base-System)
+
+[Configure the System](https://github.com/dhiee1598/dotfiles/wiki/Home/Configuration)
+
+[Install a Desktop Environment](https://github.com/dhiee1598/dotfiles/wiki/Home/Desktop-Environment)
+
+[Post Installation](https://github.com/dhiee1598/dotfiles/wiki/Home/Post-Installation)
+
+🎯 Why Arch Linux?
+
+Lightweight & minimal – you control what’s installed
+
+Rolling release – always up to date
+
+Learning experience – you’ll understand Linux internals
+
+Huge community & documentation – the Arch Wiki is unmatched
