@@ -11,6 +11,5 @@ This guide walks you through a **basic installation** of Arch Linux.
 - [Boot and Connect to Internet](Boot-and-Internet)
 - [Format the Disk (Wipe & Use Whole Disk)](Format-Disk)
 - [Install the Base System](Base-System)
-- [Configure the System](Configuration)
 - [Install a Desktop Environment](Desktop-Environment)
 - [Post Installation](Post-Installation)
