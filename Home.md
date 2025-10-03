@@ -61,15 +61,15 @@ Here’s the flow of the installation process:
 
 Navigate through the following pages in the sidebar:
 
-[Preparation](https://github.com/dhiee1598/dotfiles/wiki/Home/Preparation)
+[Preparation](https://github.com/dhiee1598/dotfiles/wiki/Preparation)
 
-[Boot and Connect to Internet](https://github.com/dhiee1598/dotfiles/wiki/Home/Boot-and-Internet)
+[Boot and Connect to Internet](https://github.com/dhiee1598/dotfiles/wiki/Boot-and-Internet)
 
 [Format the Disk](https://github.com/dhiee1598/dotfiles/wiki/Format-Disk)
 
-[Install the Base System](https://github.com/dhiee1598/dotfiles/wiki/Home/Base-System)
+[Install the Base System](https://github.com/dhiee1598/dotfiles/wiki/Base-System)
 
-[Install a Desktop Environment](https://github.com/dhiee1598/dotfiles/wiki/Home/Desktop-Environment)
+[Install a Desktop Environment](https://github.com/dhiee1598/dotfiles/wiki/Desktop-Environment)
 
 ---
 
